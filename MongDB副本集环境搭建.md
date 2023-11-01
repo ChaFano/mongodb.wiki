@@ -1,5 +1,8 @@
 ### 1、服务器准备
-准备一台linux 服务器（改文档用的是 ubantu20）
+准备一台linux 服务器（改文档用的是 ubantu20）,如图是副本集结构：
+<div>
+<image src="https://img-blog.csdnimg.cn/1520c79d76e74d5496998ed23c17c403.png#pic_center"/>
+</div>
 
 ### 2、软件解压
 ```JavaScript
